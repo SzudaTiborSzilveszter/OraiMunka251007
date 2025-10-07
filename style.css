@@ -103,3 +103,25 @@ h4{
     /*width: 500px;*/
     border-style: none;
 }
+
+#tablazat,td{
+    border: 2px black solid;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.elso{
+    background-color: blue;
+}
+
+.masodik{
+    background-color: green;
+}
+
+.harmadik{
+    background-color: red;
+}
+
+.negyedik{
+    background-color: yellow;
+}
